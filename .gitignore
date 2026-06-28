@@ -1,0 +1,6 @@
+isos/
+*.DS_Store
+pl_lab/build/
+pl_lab/tests/*.lst
+pl_lab/tests/*.pld
+pl_lab/tests/*.lab
